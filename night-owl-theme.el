@@ -3245,40 +3245,29 @@ Also affects 'linum-mode' background."
      ((t (:foreground ,night-owl-background))))
 
    `(org-level-1
-     ((t (:inherit ,night-owl-pitch
-                   :height ,night-owl-height-plus-4
-                   :foreground ,night-owl-heading))))
+     ((t (:inherit outline-1)))
+     )
 
    `(org-level-2
-     ((t (:inherit ,night-owl-pitch
-                   :height ,night-owl-height-plus-3
-                   :foreground ,night-owl-heading))))
+     ((t (:inherit outline-2))))
 
    `(org-level-3
-     ((t (:inherit ,night-owl-pitch
-                   :height ,night-owl-height-plus-2
-                   :foreground ,night-owl-heading))))
+     ((t (:inherit outline-3))))
 
    `(org-level-4
-     ((t (:inherit ,night-owl-pitch
-                   :height ,night-owl-height-plus-1
-                   :foreground ,night-owl-heading))))
+     ((t (:inherit outline-4))))
 
    `(org-level-5
-     ((t (:inherit ,night-owl-pitch
-                   :foreground ,night-owl-heading))))
+     ((t (:inherit outline-5))))
 
    `(org-level-6
-     ((t (:inherit ,night-owl-pitch
-                   :foreground ,night-owl-heading))))
+     ((t (:inherit outline-6))))
 
    `(org-level-7
-     ((t (:inherit ,night-owl-pitch
-                   :foreground ,night-owl-heading))))
+     ((t (:inherit outline-7))))
 
    `(org-level-8
-     ((t (:inherit ,night-owl-pitch
-                   :foreground ,night-owl-heading))))
+      ((t (:inherit outline-8))))
 
    `(org-link
      ((t (:foreground ,night-owl-blue
@@ -3404,28 +3393,40 @@ Also affects 'linum-mode' background."
 
    ;; outline {{{
    `(outline-1
-     ((t (:inherit org-level-1))))
+     ((t (:inherit ,night-owl-pitch
+                   :height ,night-owl-height-plus-4
+                   :foreground ,night-owl-heading))))
 
    `(outline-2
-     ((t (:inherit org-level-2))))
+     ((t (:inherit ,night-owl-pitch
+                   :height ,night-owl-height-plus-3
+                   :foreground ,night-owl-heading))))
 
    `(outline-3
-     ((t (:inherit org-level-3))))
+      ((t (:inherit ,night-owl-pitch
+           :height ,night-owl-height-plus-2
+           :foreground ,night-owl-heading))))
 
    `(outline-4
-     ((t (:inherit org-level-4))))
+      ((t (:inherit ,night-owl-pitch
+           :height ,night-owl-height-plus-1
+           :foreground ,night-owl-heading))))
 
    `(outline-5
-     ((t (:inherit org-level-5))))
+     ((t (:inherit ,night-owl-pitch 
+          :foreground ,night-owl-heading))))
 
    `(outline-6
-     ((t (:inherit org-level-6))))
+     ((t (:inherit ,night-owl-pitch
+          :foreground ,night-owl-heading))))
 
    `(outline-7
-     ((t (:inherit org-level-7))))
+     ((t (:inherit ,night-owl-pitch
+          :foreground ,night-owl-heading))))
 
    `(outline-8
-     ((t (:inherit org-level-8))))
+     ((t (:inherit ,night-owl-pitch
+          :foreground ,night-owl-heading))))
    ;; }}}
 
    ;; parenface {{{
